@@ -21,3 +21,27 @@ doc/_build/
 doc/api/
 doc/auto_examples/
 doc/modules/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Compiled files
+*.cpp
+*.c
+*.pyd
+*.so
+
+# Debug files
+debug.log
